@@ -1,0 +1,70 @@
+.user {
+  display: flex;
+  flex-direction: row;
+  border-top: #000000 1px dashed;
+}
+
+.userStats {
+  color: #bbbbbb;
+  text-align: right;
+  width: 30%;
+}
+
+.user_mid {
+  margin-left: 2rem;
+  margin-top: auto;
+  margin-bottom: auto;
+  width: 60%;
+}
+
+.userUsername {
+  color: cornflowerblue;
+  cursor: pointer;
+}
+
+.user.selected {
+  background-color: #f3f3f3;
+  opacity: 0.6;
+  pointer-events: none;
+  cursor: default;
+}
+
+.user-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e1e4e8;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.user-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-color: var(--brand-color);
+}
+
+.user-card.selected {
+  border-color: var(--brand-color);
+  background-color: rgba(var(--brand-color-rgb), 0.05);
+}
+
+.user-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.username {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--brand-color);
+  margin: 0;
+}
+
+.join-date {
+  font-size: 14px;
+  color: #666;
+}

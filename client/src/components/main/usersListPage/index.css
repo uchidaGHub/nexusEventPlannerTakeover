@@ -1,0 +1,59 @@
+.users_list:last-child {
+  border-bottom: #000000 1px dashed;
+}
+
+.user-card-container {
+  flex: 2;
+}
+
+/* Style the search input */
+.user-search-input {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+  margin-bottom: 24px;
+}
+
+.user-search-input:focus {
+  outline: none;
+  border-color: var(--brand-color);
+  box-shadow: 0 0 0 3px rgba(var(--brand-color-rgb), 0.1);
+}
+
+/* Style the user cards */
+.users_list {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+
+.user-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e1e4e8;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.user-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-color: var(--brand-color);
+}
+
+/* Remove the divider lines */
+.user-card-container {
+  padding: 24px;
+}
+
+.user-card.selected {
+  border-color: var(--brand-color);
+  background-color: rgba(var(--brand-color-rgb), 0.05);
+}

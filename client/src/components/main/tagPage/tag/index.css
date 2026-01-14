@@ -1,0 +1,89 @@
+.tagNode {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: calc(33.33% - 1rem);
+  min-width: 250px;
+}
+
+.tagNode:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-color: #4a90e2;
+}
+
+.tagName {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.tagDescription {
+  color: #6c757d;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  flex-grow: 1;
+}
+
+.tagNode > div:last-child {
+  color: #4a90e2;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.4rem 0.8rem;
+  background: #e3f2fd;
+  border-radius: 20px;
+  display: inline-block;
+  width: fit-content;
+}
+
+.tagStats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #4a90e2;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.tagStats > div {
+  padding: 0.4rem 0.8rem;
+  background: #e3f2fd;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.follow-button {
+  padding: 0.4rem 0.8rem;
+  background: #e3f2fd;
+  border: 1px solid #bbdefb;
+  border-radius: 20px;
+  color: #4a90e2;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.follow-button:hover {
+  background: #bbdefb;
+  transform: translateY(-1px);
+}
+
+.follow-button.following {
+  background: #4a90e2;
+  color: white;
+  border-color: #4a90e2;
+}
+
+.follow-button.following:hover {
+  background: #357abd;
+}

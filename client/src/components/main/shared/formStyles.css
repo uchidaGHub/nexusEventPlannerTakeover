@@ -1,0 +1,128 @@
+/* Shared styles for forms and buttons */
+.form_container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e9ecef;
+}
+
+.form_postBtn {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  color: #ffffff;
+  background: var(--brand-color);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(74, 144, 226, 0.2);
+}
+
+.form_postBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(74, 144, 226, 0.25);
+}
+
+.btn_indicator_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.mandatory_indicator {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Input and TextArea styles */
+.input_container,
+.textarea_container {
+  margin-bottom: 1.5rem;
+}
+
+.input_label,
+.textarea_label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.input_hint {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.input_field,
+.textarea_field {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.input_field:focus,
+.textarea_field:focus {
+  outline: none;
+  border-color: var(--brand-color);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.error_text {
+  color: #dc3545;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* Question page specific styles */
+.order_button {
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  color: #4a5568;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.order_button:hover {
+  background: #f8fafc;
+  border-color: var(--brand-color);
+  color: var(--brand-color);
+  transform: translateY(-1px);
+}
+
+.order_button.selected {
+  background: var(--brand-color);
+  color: white;
+  border-color: var(--brand-color);
+}
+
+/* Tag styles */
+.question_tag_button {
+  color: var(--brand-color);
+  background: rgba(74, 144, 226, 0.1);
+  border: none;
+  border-radius: 25px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.question_tag_button:hover {
+  background: rgba(74, 144, 226, 0.2);
+  transform: translateY(-1px);
+}

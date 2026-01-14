@@ -1,0 +1,14 @@
+Body for creating new event
+{
+    "title": "Test Completed Event",
+    "description": "Event created to test features for completed events",
+    "location": "Boston MA",
+    "hostUser": "test_uchida2",
+    "eventStartDate": "2025-01-01T10:00:00Z",
+    "eventEndDate": "2025-01-01T12:00:00Z",
+    "capacity": 5,
+    "community": "random_community",
+    "listCategories": ["c1", "c2", "c3"],
+    "listKeywords": ["k1", "k2", "k3"],
+    "visibility": "public"
+}

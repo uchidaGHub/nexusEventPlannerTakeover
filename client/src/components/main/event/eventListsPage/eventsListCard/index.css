@@ -1,0 +1,66 @@
+.event-list-card {
+  padding: 1.5rem;
+  margin-bottom: 8px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.event-list-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-color: #4a90e2;
+}
+
+.event-list-card h2 {
+  margin: 0 0 0.8rem 0;
+  color: #212529;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.event-list-card p {
+  margin: 0.5rem 0;
+  color: #495057;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.event-status-hosted {
+  color: #ff9800;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  text-align: center;
+  padding: 0.5rem 1rem;
+  background-color: #fff3e0;
+  border-radius: 20px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.event-status-attending {
+  color: #28a745;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  text-align: center;
+  padding: 0.5rem 1rem;
+  background-color: #e8f5e9;
+  border-radius: 20px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.event-status-completed {
+  color: #dc3545;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  text-align: center;
+  padding: 0.5rem 1rem;
+  background-color: #ffebee;
+  border-radius: 20px;
+  display: inline-block;
+  font-weight: 500;
+}

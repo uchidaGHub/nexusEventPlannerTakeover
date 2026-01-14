@@ -1,0 +1,48 @@
+.questionBody {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 24px;
+  padding: 24px 0;
+  color: #586069;
+}
+
+.answer_question_view {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 15px;
+}
+
+.follow-button {
+  background: none;
+  border: 1px solid #e1e4e8;
+  border-radius: 15px;
+  padding: 4px 12px;
+  font-size: 14px;
+  color: #586069;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.follow-button.following {
+  background-color: #2ea44f;
+  color: white;
+  border-color: #2ea44f;
+}
+
+.answer_question_right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.question_author {
+  color: #2ea44f;
+  font-weight: 500;
+}
+
+.answer_question_meta {
+  color: #586069;
+}

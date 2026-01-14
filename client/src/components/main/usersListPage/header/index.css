@@ -1,0 +1,59 @@
+/* Remove old styles */
+#user_search_bar {
+  margin-left: auto;
+  margin-right: auto;
+  width: 70%;
+  margin-top: auto;
+  height: 2rem;
+}
+
+.bold_title {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Clean header styles without border */
+.header-container {
+  background: transparent;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+}
+
+.header-content h1 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.user-count {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+}
+
+.user-search-input {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+}
+
+.user-search-input:focus {
+  outline: none;
+  border-color: var(--brand-color);
+  box-shadow: 0 0 0 3px rgba(var(--brand-color-rgb), 0.1);
+}

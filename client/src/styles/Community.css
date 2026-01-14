@@ -1,0 +1,21 @@
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.member-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-button,
+.invite-btn,
+.leave-btn {
+  display: flex;
+  align-items: center; /* Vertically centers the text */
+  justify-content: center; /* Horizontally centers the text */
+  padding: 8px 16px; /* Add consistent padding */
+  height: 36px; /* Consistent height */
+}

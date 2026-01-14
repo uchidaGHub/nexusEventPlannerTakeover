@@ -1,0 +1,47 @@
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import './index.css';
+import { io } from 'socket.io-client';
+import { useEffect, useState } from 'react';
+import FakeStackOverflow from './components/fakestackoverflow';
+import { FakeSOSocket } from './types/types';
+import CommunitiesPage from './components/community/CommunitiesPage';
+
+const container = document.getElementById('root');
+
+const App = () => {
+  const [socket, setSocket] = useState<FakeSOSocket | null>(null);
+
+  const serverURL = process.env.REACT_APP_SERVER_URL;
+
+  if (serverURL === undefined) {
+    throw new Error("Environment variable 'REACT_APP_SERVER_URL' must be defined");
+  }
+
+  useEffect(() => {
+    if (!socket) {
+      setSocket(io(serverURL));
+    }
+
+    return () => {
+      if (socket !== null) {
+        socket.disconnect();
+      }
+    };
+  }, [socket, serverURL]);
+
+  return (
+    <Router>
+      <FakeStackOverflow socket={socket}>
+        <Routes>
+          <Route path='/*' element={<CommunitiesPage />} />
+        </Routes>
+      </FakeStackOverflow>
+    </Router>
+  );
+};
+
+if (container) {
+  const root = ReactDOM.createRoot(container);
+  root.render(<App />);
+}
